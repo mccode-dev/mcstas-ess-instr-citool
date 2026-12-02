@@ -30,7 +30,7 @@ REPOS = [
           standard_layout = False, public = True ),
     dict( name = "ESTIA", repo = "estia",
           description = "Polarised neutron reflectometer",
-          standard_layout = False, public = True ),
+          standard_layout = True, public = True ),
     dict( name = "FREIA", repo = "freia",
           description = "Liquid interfaces reflectometer",
           standard_layout = True, public = True ),
