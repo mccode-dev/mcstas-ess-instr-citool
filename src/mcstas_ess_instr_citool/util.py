@@ -2,7 +2,7 @@ import subprocess
 
 from .errors import SetupError
 
-minimum_mcstas_version = (3,9,0)
+minimum_mcstas_version = (3,10,5)
 minimum_mcstasscript_version = (0,0,94)
 
 _cache = [None]

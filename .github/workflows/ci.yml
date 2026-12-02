@@ -110,7 +110,7 @@ jobs:
               - conda-forge
               - nodefaults
           create-args: >-
-            mcstas>=3.9.0
+            mcstas>=3.10.5
             mcstasscript>=0.0.94
             python
             pip

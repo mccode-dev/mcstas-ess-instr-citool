@@ -179,9 +179,9 @@ TODO items for the EXAMPLE model
 
 The optional `citool.toml` file holds settings of the tool for the project,
 in TOML. The only setting is `ncount`, the number of neutrons of each
-`%Example` test in the full tests (`runci`), instead of the default of
+`%Test` test in the full tests (`runci`), instead of the default of
 `mctest` (1e6). It is meant for models whose tests would otherwise take too
-long, and the expected values in the `%Example` lines must then be valid
+long, and the expected values in the `%Test` lines must then be valid
 for that number of neutrons (within the 20% tolerance of `mctest`):
 
 ```toml
@@ -197,8 +197,8 @@ optional `pip:` subsection in the dependencies). Additionally:
 
 * The channels must be exactly `conda-forge` and `nodefaults`.
 * `mcstas`, `python` and `pip` must be listed as conda dependencies.
-* `mcstas` must have an explicit lower bound of at least 3.9.0
-  (e.g. `mcstas >= 3.9.0`).
+* `mcstas` must have an explicit lower bound of at least 3.10.5
+  (e.g. `mcstas >= 3.10.5`).
 * Only lower bounds (`>=` or `>`) are allowed as version constraints. Exact
   versions, upper bounds etc. (including conda's bare version syntax like
   `numpy 1.26.*`) are only allowed for packages on a hardwired allowlist
@@ -218,7 +218,7 @@ channels:
   - nodefaults
 
 dependencies:
-  - mcstas >= 3.9.0
+  - mcstas >= 3.10.5
   - python >= 3.12
   - pip
   - numpy >= 1.26
