@@ -19,7 +19,7 @@ minimal_requirements = {
 # Conda packages for which exact versions, upper bounds, or other
 # non-lower-bound constraints are allowed.
 #
-# Lower bounds such as "mcstas >= 3.9.0" are allowed for every package.
+# Lower bounds such as "mcstas >= 3.10.5" are allowed for every package.
 conda_pinning_allowed = set({
     "nosuchpkgyet",
 })
@@ -588,7 +588,7 @@ def validate_conda_requirements(
             {
                 "name": "mcstas",
                 "source": "conda",
-                "requirement": ">=3.9.0",
+                "requirement": ">=3.10.5",
             },
             {
                 "name": "pip",
@@ -882,7 +882,7 @@ def validate_conda_requirements(
 def _validate_mcstas_lower_bound(path: Path, conda_specs: list[str]) -> None:
     """
     The mcstas dependency must have an explicit lower bound of at least
-    minimum_mcstas_version, e.g. "mcstas >= 3.9.0".
+    minimum_mcstas_version, e.g. "mcstas >= 3.10.5".
     """
     min_str = ".".join(str(i) for i in minimum_mcstas_version)
     for raw_spec in conda_specs:

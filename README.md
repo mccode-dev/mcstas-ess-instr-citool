@@ -204,8 +204,8 @@ optional `pip:` subsection in the dependencies). Additionally:
 
 * The channels must be exactly `conda-forge` and `nodefaults`.
 * `mcstas`, `python` and `pip` must be listed as conda dependencies.
-* `mcstas` must have an explicit lower bound of at least 3.9.0
-  (e.g. `mcstas >= 3.9.0`).
+* `mcstas` must have an explicit lower bound of at least 3.10.5
+  (e.g. `mcstas >= 3.10.5`).
 * Only lower bounds (`>=` or `>`) are allowed as version constraints. Exact
   versions, upper bounds etc. (including conda's bare version syntax like
   `numpy 1.26.*`) are only allowed for packages on a hardwired allowlist
@@ -225,7 +225,7 @@ channels:
   - nodefaults
 
 dependencies:
-  - mcstas >= 3.9.0
+  - mcstas >= 3.10.5
   - python >= 3.12
   - pip
   - numpy >= 1.26
@@ -260,12 +260,12 @@ dependencies:
 Install with `pip install -e .` (Python 3.11 or newer).
 `mcstas-ess-instr-citool --version` shows the installed version (see
 [Versions and releases](#versions-and-releases)). The `generate`,
-`generatepy`, `modelcheck` and `runci` actions need McStas 3.9.0 or newer
+`generatepy`, `modelcheck` and `runci` actions need McStas 3.10.5 or newer
 (with McStasScript 0.0.94 or newer), for example from a conda environment
 created with:
 
 ```
-conda create -n mcstas -c conda-forge --override-channels "mcstas>=3.9.0" "mcstasscript>=0.0.94"
+conda create -n mcstas -c conda-forge --override-channels "mcstas>=3.10.5" "mcstasscript>=0.0.94"
 ```
 
 Usage:

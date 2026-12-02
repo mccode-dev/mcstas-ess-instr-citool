@@ -9,12 +9,12 @@ pip install git+https://github.com/mccode-dev/mcstas-ess-instr-citool.git
 or with `pip install -e .` from a clone of the repository.
 `mcstas-ess-instr-citool --version` shows the installed version (see
 [](development.md#versions-and-releases)). The `generate`,
-`generatepy`, `modelcheck` and `runci` actions need McStas 3.9.0 or newer
+`generatepy`, `modelcheck` and `runci` actions need McStas 3.10.5 or newer
 (with McStasScript 0.0.94 or newer), for example from a conda environment
 created with:
 
 ```
-conda create -n mcstas -c conda-forge --override-channels "mcstas>=3.9.0" "mcstasscript>=0.0.94"
+conda create -n mcstas -c conda-forge --override-channels "mcstas>=3.10.5" "mcstasscript>=0.0.94"
 ```
 
 Usage (see also the [](cmdline.md)):
