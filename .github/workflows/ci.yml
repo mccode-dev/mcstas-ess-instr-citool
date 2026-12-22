@@ -93,6 +93,10 @@ jobs:
   mcstas:
     name: Full tests with McStas (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
+    env:
+      # Single node: keep Open MPI off the RDMA device of some GitHub runners
+      OMPI_MCA_pml: ob1
+      OMPI_MCA_btl: self,sm
     strategy:
       fail-fast: false
       matrix:
